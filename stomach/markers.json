@@ -1,0 +1,396 @@
+{
+ "esophagus": {
+  "position": "0.0032 0.1216 0.0270",
+  "normal": "-0.904 -0.308 0.297",
+  "view": "-0.789 0.087 0.608",
+  "mm": [
+   3.2,
+   -27.0,
+   121.6
+  ],
+  "sapma": 0.7,
+  "durum": "",
+  "gorunurluk": 0.87,
+  "onden": true
+ },
+ "his_angle": {
+  "position": "0.0342 0.1152 0.0226",
+  "normal": "-0.706 0.504 0.497",
+  "view": "-0.329 0.776 0.538",
+  "mm": [
+   34.2,
+   -22.6,
+   115.2
+  ],
+  "sapma": 1.0,
+  "durum": "",
+  "gorunurluk": 0.73,
+  "onden": true
+ },
+ "fundus": {
+  "position": "0.0626 0.1460 -0.0022",
+  "normal": "-0.058 0.986 0.159",
+  "view": "0.041 0.819 0.572",
+  "mm": [
+   62.6,
+   2.2,
+   146.0
+  ],
+  "sapma": 1.2,
+  "durum": "",
+  "gorunurluk": 1.0,
+  "onden": true
+ },
+ "body": {
+  "position": "0.0934 0.0487 0.0722",
+  "normal": "0.969 -0.239 0.064",
+  "view": "0.931 0.058 0.360",
+  "mm": [
+   93.4,
+   -72.2,
+   48.7
+  ],
+  "sapma": 1.7,
+  "durum": "",
+  "gorunurluk": 0.9,
+  "onden": false
+ },
+ "incisura": {
+  "position": "0.0204 0.0236 0.0842",
+  "normal": "-0.768 0.631 -0.113",
+  "view": "-0.429 0.735 0.525",
+  "mm": [
+   20.4,
+   -84.2,
+   23.6
+  ],
+  "sapma": 1.4,
+  "durum": "",
+  "gorunurluk": 0.78,
+  "onden": true
+ },
+ "antrum": {
+  "position": "0.0030 0.0275 0.0743",
+  "normal": "0.595 0.670 -0.445",
+  "view": "0.016 0.819 0.573",
+  "mm": [
+   3.0,
+   -74.3,
+   27.5
+  ],
+  "sapma": 1.3,
+  "durum": "",
+  "gorunurluk": 0.69,
+  "onden": false
+ },
+ "pylorus": {
+  "position": "-0.0152 0.0345 0.0648",
+  "normal": "0.064 -0.334 0.940",
+  "view": "-0.008 0.819 0.574",
+  "mm": [
+   -15.2,
+   -64.8,
+   34.5
+  ],
+  "sapma": 2.2,
+  "durum": "",
+  "gorunurluk": 0.61,
+  "onden": false
+ },
+ "duodenum": {
+  "position": "-0.0336 0.0458 0.0568",
+  "normal": "0.521 0.694 -0.497",
+  "view": "-0.175 0.819 0.546",
+  "mm": [
+   -33.6,
+   -56.8,
+   45.8
+  ],
+  "sapma": 1.3,
+  "durum": "",
+  "gorunurluk": 0.77,
+  "onden": false
+ },
+ "z_line": {
+  "position": "0.0210 0.1066 0.0260",
+  "normal": "-0.103 -0.532 0.840",
+  "view": "0.182 0.194 0.964",
+  "mm": [
+   21.0,
+   -26.0,
+   106.6
+  ],
+  "sapma": 0.3,
+  "durum": "kesit",
+  "gorunurluk": 0.9,
+  "onden": true
+ },
+ "rugae": {
+  "position": "0.0658 0.0438 0.0463",
+  "normal": "-0.103 -0.532 0.840",
+  "view": "-0.042 0.166 0.985",
+  "mm": [
+   65.8,
+   -46.3,
+   43.8
+  ],
+  "sapma": 7.4,
+  "durum": "kesit",
+  "gorunurluk": 0.88,
+  "onden": true
+ },
+ "gastric_canal": {
+  "position": "0.0341 0.0561 0.0557",
+  "normal": "0.180 -0.703 0.688",
+  "view": "0.501 0.071 0.862",
+  "mm": [
+   34.1,
+   -55.7,
+   56.1
+  ],
+  "sapma": 0.8,
+  "durum": "kesit",
+  "gorunurluk": 0.78,
+  "onden": true
+ },
+ "wall_layers": {
+  "position": "0.0951 0.0661 0.0667",
+  "normal": "0.002 0.533 0.846",
+  "view": "-0.002 0.182 0.983",
+  "mm": [
+   95.1,
+   -66.7,
+   66.1
+  ],
+  "sapma": 0.2,
+  "durum": "kesit",
+  "gorunurluk": 1.0,
+  "onden": true
+ },
+ "pyloric_sphincter": {
+  "position": "-0.0121 0.0349 0.0686",
+  "normal": "-0.326 0.259 0.909",
+  "view": "-0.019 0.150 0.988",
+  "mm": [
+   -12.1,
+   -68.6,
+   34.9
+  ],
+  "sapma": 2.0,
+  "durum": "kesit",
+  "gorunurluk": 0.98,
+  "onden": true
+ },
+ "pyloric_opening": {
+  "position": "-0.0213 0.0253 0.0677",
+  "normal": "-0.677 -0.135 0.724",
+  "view": "0.020 0.193 0.981",
+  "mm": [
+   -21.3,
+   -67.7,
+   25.3
+  ],
+  "sapma": 1.0,
+  "durum": "kesit",
+  "gorunurluk": 0.94,
+  "onden": true
+ },
+ "coeliac_trunk": {
+  "position": "0.0087 0.0517 0.0413",
+  "normal": "-0.109 -0.426 0.898",
+  "view": "-0.220 0.777 0.590",
+  "mm": [
+   8.7,
+   -41.3,
+   51.7
+  ],
+  "sapma": 3.5,
+  "durum": "",
+  "gorunurluk": 0.66,
+  "onden": true
+ },
+ "left_gastric_artery": {
+  "position": "0.0103 0.0633 0.0472",
+  "normal": "-0.711 -0.038 0.702",
+  "view": "-0.363 0.137 0.922",
+  "mm": [
+   10.3,
+   -47.2,
+   63.3
+  ],
+  "sapma": 1.5,
+  "durum": "",
+  "gorunurluk": 0.95,
+  "onden": true
+ },
+ "right_gastric_artery": {
+  "position": "-0.0165 0.0450 0.0631",
+  "normal": "-0.249 0.783 0.570",
+  "view": "-0.020 0.519 0.855",
+  "mm": [
+   -16.5,
+   -63.1,
+   45.0
+  ],
+  "sapma": 0.8,
+  "durum": "",
+  "gorunurluk": 0.81,
+  "onden": true
+ },
+ "right_gastroepiploic_artery": {
+  "position": "0.0632 -0.0256 0.1010",
+  "normal": "-0.147 -0.749 0.646",
+  "view": "0.177 -0.204 0.963",
+  "mm": [
+   63.2,
+   -101.0,
+   -25.6
+  ],
+  "sapma": 1.1,
+  "durum": "",
+  "gorunurluk": 0.74,
+  "onden": true
+ },
+ "left_gastroepiploic_artery": {
+  "position": "0.1144 0.0588 0.0172",
+  "normal": "0.316 -0.917 0.244",
+  "view": "0.935 0.224 0.275",
+  "mm": [
+   114.4,
+   -17.2,
+   58.8
+  ],
+  "sapma": 1.1,
+  "durum": "",
+  "gorunurluk": 0.76,
+  "onden": false
+ },
+ "short_gastric_arteries": {
+  "position": "0.1151 0.0833 -0.0075",
+  "normal": "0.860 0.492 0.134",
+  "view": "0.901 0.428 -0.071",
+  "mm": [
+   115.1,
+   7.5,
+   83.3
+  ],
+  "sapma": 0.6,
+  "durum": "",
+  "gorunurluk": 0.88,
+  "onden": true
+ },
+ "left_gastric_vein": {
+  "position": "0.0010 0.0632 0.0425",
+  "normal": "-0.851 0.128 0.510",
+  "view": "-0.707 0.147 0.692",
+  "mm": [
+   1.0,
+   -42.5,
+   63.2
+  ],
+  "sapma": 2.1,
+  "durum": "",
+  "gorunurluk": 0.97,
+  "onden": true
+ },
+ "right_gastroepiploic_vein": {
+  "position": "0.0341 -0.0403 0.1021",
+  "normal": "-0.012 -0.985 0.172",
+  "view": "-0.004 -0.035 0.999",
+  "mm": [
+   34.1,
+   -102.1,
+   -40.3
+  ],
+  "sapma": 1.2,
+  "durum": "",
+  "gorunurluk": 0.72,
+  "onden": false
+ },
+ "posterior_vagus": {
+  "position": "0.0021 0.1226 0.0167",
+  "normal": "-0.962 -0.263 -0.070",
+  "view": "-0.582 0.069 -0.810",
+  "mm": [
+   2.1,
+   -16.7,
+   122.6
+  ],
+  "sapma": 1.1,
+  "durum": "",
+  "gorunurluk": 0.98,
+  "onden": false
+ },
+ "lesser_omentum": {
+  "position": "-0.0109 0.0803 0.0565",
+  "normal": "-0.684 0.705 0.187",
+  "view": "-0.145 0.144 0.979",
+  "mm": [
+   -10.9,
+   -56.5,
+   80.3
+  ],
+  "sapma": 5.8,
+  "durum": "",
+  "gorunurluk": 0.81,
+  "onden": true
+ },
+ "hepatoduodenal_ligament": {
+  "position": "-0.0359 0.0615 0.0544",
+  "normal": "-0.103 -0.532 0.840",
+  "view": "-0.373 0.123 0.920",
+  "mm": [
+   -35.9,
+   -54.4,
+   61.5
+  ],
+  "sapma": 1.5,
+  "durum": "",
+  "gorunurluk": 0.76,
+  "onden": true
+ },
+ "greater_omentum": {
+  "position": "0.0409 -0.0582 0.1031",
+  "normal": "0.192 -0.253 0.948",
+  "view": "0.028 0.046 0.999",
+  "mm": [
+   40.9,
+   -103.1,
+   -58.2
+  ],
+  "sapma": 3.3,
+  "durum": "",
+  "gorunurluk": 0.94,
+  "onden": true
+ },
+ "anterior_vagus": {
+  "position": "0.0120 0.1213 0.0378",
+  "normal": "0.094 0.550 0.830",
+  "view": "0.104 0.174 0.979",
+  "mm": [
+   12.0,
+   -37.8,
+   121.3
+  ],
+  "sapma": 1.2,
+  "durum": "",
+  "gorunurluk": 0.89,
+  "onden": true,
+  "kesitte_gizle": true
+ },
+ "latarjet": {
+  "position": "0.0238 0.0466 0.0806",
+  "normal": "-0.564 0.235 0.792",
+  "view": "-0.134 0.140 0.981",
+  "mm": [
+   23.8,
+   -80.6,
+   46.6
+  ],
+  "sapma": 0.3,
+  "durum": "",
+  "gorunurluk": 0.9,
+  "onden": true,
+  "kesitte_gizle": true
+ }
+}

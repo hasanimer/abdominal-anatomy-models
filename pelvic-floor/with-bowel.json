@@ -1,0 +1,33 @@
+{
+ "description": "List to apply when the bowel model (bowel/intestine-detailed.glb) is loaded together with this model. The names are object names of the bowel model. This model also has an object named Mezorektum; that one is not hidden.",
+ "hide": [
+  "Rektum",
+  "Anal kanal",
+  "Kolon penceresi (rektum)",
+  "Mezorektum",
+  "Kolon mukozası",
+  "Kolon kesiti"
+ ],
+ "keepClosed": [
+  "Kolon pencereleri"
+ ],
+ "clip": {
+  "objects": [
+   "Arterler",
+   "Venler"
+  ],
+  "plane": {
+   "normal": [
+    0.0,
+    0.707107,
+    0.707107
+   ],
+   "constant": 0.1079
+  },
+  "rule": "points with normal . p + constant >= 0 are kept (three.js Plane, meters, glTF axes)"
+ },
+ "hideIfNoClipping": [
+  "Arterler",
+  "Venler"
+ ]
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use these models, please cite them as below.
+title: Abdominal anatomy 3D models
+type: dataset
+authors:
+  - name: hasanimer
+    website: https://github.com/hasanimer
+abstract: >-
+  Eleven detailed 3D models (GLB) of abdominal surgical anatomy, built from
+  published measurements: gallbladder and bile ducts, liver, pancreas and
+  duodenum, spleen, stomach, esophagus and diaphragm, bowel, pelvic floor,
+  peritoneum, kidneys, and skin with the anterior abdominal wall. The models
+  are schematic and are awaiting physician review. They must not be used for
+  diagnosis or surgical planning.
+keywords:
+  - surgical anatomy
+  - abdomen
+  - 3D model
+  - glTF
+  - medical education
+license: CC-BY-NC-4.0
+url: https://github.com/hasanimer/abdominal-anatomy-models
+repository-code: https://github.com/hasanimer/abdominal-anatomy-models

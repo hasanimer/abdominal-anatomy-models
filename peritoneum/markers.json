@@ -1,0 +1,506 @@
+{
+ "anterior_parietal": {
+  "position": "0.0422 -0.0351 0.1340",
+  "normal": "0.144 0.042 0.989",
+  "view": "0.144 0.042 0.989",
+  "mm": [
+   42.2,
+   -134.0,
+   -35.1
+  ],
+  "sapma": 10.5,
+  "durum": "duvar",
+  "gorunurluk": 1.0,
+  "onden": true
+ },
+ "right_diaphragm": {
+  "position": "-0.1347 0.1050 -0.0074",
+  "normal": "0.178 -0.959 0.222",
+  "view": "0.455 0.002 0.891",
+  "mm": [
+   -134.7,
+   7.4,
+   105.0
+  ],
+  "sapma": 2.7,
+  "durum": "karaciger",
+  "gorunurluk": 0.88,
+  "onden": false
+ },
+ "left_diaphragm": {
+  "position": "0.1398 0.1171 -0.0013",
+  "normal": "-0.254 -0.949 0.185",
+  "view": "-0.428 -0.078 0.900",
+  "mm": [
+   139.8,
+   1.3,
+   117.1
+  ],
+  "sapma": 4.1,
+  "durum": "on",
+  "gorunurluk": 0.88,
+  "onden": false
+ },
+ "posterior_parietal": {
+  "position": "0.0491 -0.0700 0.0098",
+  "normal": "0.309 -0.928 0.208",
+  "view": "0.141 0.105 0.984",
+  "mm": [
+   49.1,
+   -9.8,
+   -70.0
+  ],
+  "sapma": 3.6,
+  "durum": "bagirsak",
+  "gorunurluk": 0.84,
+  "onden": false
+ },
+ "pelvic_peritoneum": {
+  "position": "0.0528 -0.1642 0.0515",
+  "normal": "-0.195 -0.278 0.941",
+  "view": "-0.082 0.818 0.570",
+  "mm": [
+   52.8,
+   -51.5,
+   -164.2
+  ],
+  "sapma": 1.9,
+  "durum": "bagirsak",
+  "gorunurluk": 0.82,
+  "onden": true
+ },
+ "visceral_peritoneum": {
+  "position": "-0.0475 -0.0957 0.1024",
+  "normal": "-0.103 -0.532 0.840",
+  "view": "-0.061 0.149 0.987",
+  "mm": [
+   -47.5,
+   -102.4,
+   -95.7
+  ],
+  "sapma": 3.7,
+  "durum": "omentum",
+  "gorunurluk": 0.95,
+  "onden": true
+ },
+ "falciform": {
+  "position": "-0.0262 0.0559 0.1114",
+  "normal": "0.872 -0.477 0.111",
+  "view": "0.740 0.065 0.669",
+  "mm": [
+   -26.2,
+   -111.4,
+   55.9
+  ],
+  "sapma": 7.0,
+  "durum": "on",
+  "gorunurluk": 0.89,
+  "onden": false
+ },
+ "round_ligament": {
+  "position": "-0.0050 -0.0266 0.1272",
+  "normal": "0.504 -0.553 0.663",
+  "view": "-0.039 0.064 0.997",
+  "mm": [
+   -5.0,
+   -127.2,
+   -26.6
+  ],
+  "sapma": 6.1,
+  "durum": "on",
+  "gorunurluk": 0.95,
+  "onden": true
+ },
+ "coronary": {
+  "position": "-0.0626 0.1099 -0.0302",
+  "normal": "0.141 -0.752 0.644",
+  "view": "-0.091 0.072 0.993",
+  "mm": [
+   -62.6,
+   30.2,
+   109.9
+  ],
+  "sapma": 7.8,
+  "durum": "karaciger",
+  "gorunurluk": 0.87,
+  "onden": true
+ },
+ "left_triangular": {
+  "position": "0.0403 0.1372 0.0356",
+  "normal": "-0.316 -0.493 0.811",
+  "view": "0.058 0.273 0.960",
+  "mm": [
+   40.3,
+   -35.6,
+   137.2
+  ],
+  "sapma": 1.9,
+  "durum": "on",
+  "gorunurluk": 0.91,
+  "onden": true
+ },
+ "lesser_omentum": {
+  "position": "0.0104 0.0765 0.0577",
+  "normal": "-0.055 0.194 0.979",
+  "view": "-0.043 0.236 0.971",
+  "mm": [
+   10.4,
+   -57.7,
+   76.5
+  ],
+  "sapma": 4.8,
+  "durum": "karaciger",
+  "gorunurluk": 0.86,
+  "onden": true
+ },
+ "hepatoduodenal": {
+  "position": "-0.0426 0.0635 0.0545",
+  "normal": "-0.167 -0.945 0.280",
+  "view": "-0.389 0.168 0.906",
+  "mm": [
+   -42.6,
+   -54.5,
+   63.5
+  ],
+  "sapma": 5.2,
+  "durum": "karaciger",
+  "gorunurluk": 0.85,
+  "onden": false
+ },
+ "epiploic_foramen": {
+  "position": "-0.0428 0.0593 0.0351",
+  "normal": "-0.648 -0.742 0.175",
+  "view": "-0.996 0.077 -0.038",
+  "mm": [
+   -42.8,
+   -35.1,
+   59.3
+  ],
+  "sapma": 6.9,
+  "durum": "karaciger",
+  "gorunurluk": 0.88,
+  "onden": false
+ },
+ "lesser_sac": {
+  "position": "0.0297 0.0485 0.0541",
+  "normal": "0.170 -0.930 0.326",
+  "view": "0.079 0.191 0.978",
+  "mm": [
+   29.7,
+   -54.1,
+   48.5
+  ],
+  "sapma": 5.7,
+  "durum": "alan-derin",
+  "gorunurluk": 0.95,
+  "onden": true
+ },
+ "greater_omentum": {
+  "position": "-0.0226 -0.0936 0.1207",
+  "normal": "0.038 -0.203 0.978",
+  "view": "0.006 0.014 1.000",
+  "mm": [
+   -22.6,
+   -120.7,
+   -93.6
+  ],
+  "sapma": 3.2,
+  "durum": "on",
+  "gorunurluk": 1.0,
+  "onden": true
+ },
+ "greater_omentum_posterior": {
+  "position": "0.0291 -0.0985 0.1161",
+  "normal": "0.132 -0.195 0.972",
+  "view": "0.017 -0.007 1.000",
+  "mm": [
+   29.1,
+   -116.1,
+   -98.5
+  ],
+  "sapma": 2.5,
+  "durum": "on-yaprak",
+  "gorunurluk": 1.0,
+  "onden": true
+ },
+ "transverse_mesocolon": {
+  "position": "0.0312 -0.0091 0.0810",
+  "normal": "0.064 -0.334 0.940",
+  "view": "0.030 0.659 0.751",
+  "mm": [
+   31.2,
+   -81.0,
+   -9.1
+  ],
+  "sapma": 4.1,
+  "durum": "omentum",
+  "gorunurluk": 0.86,
+  "onden": true
+ },
+ "mesentery": {
+  "position": "0.0273 -0.0722 0.0691",
+  "normal": "0.176 -0.944 0.279",
+  "view": "0.039 0.113 0.993",
+  "mm": [
+   27.3,
+   -69.1,
+   -72.2
+  ],
+  "sapma": 6.9,
+  "durum": "ince",
+  "gorunurluk": 0.86,
+  "onden": false
+ },
+ "mesentery_root": {
+  "position": "-0.0288 -0.0886 0.0283",
+  "normal": "-0.254 -0.949 0.185",
+  "view": "-0.167 -0.205 0.964",
+  "mm": [
+   -28.8,
+   -28.3,
+   -88.6
+  ],
+  "sapma": 10.9,
+  "durum": "ince",
+  "gorunurluk": 0.86,
+  "onden": false
+ },
+ "sigmoid_mesocolon": {
+  "position": "0.0364 -0.1341 0.0279",
+  "normal": "0.913 -0.398 -0.091",
+  "view": "0.550 0.819 0.162",
+  "mm": [
+   36.4,
+   -27.9,
+   -134.1
+  ],
+  "sapma": 3.1,
+  "durum": "bagirsak",
+  "gorunurluk": 0.62,
+  "onden": false
+ },
+ "gastrosplenic": {
+  "position": "0.1125 0.0791 0.0006",
+  "normal": "0.180 -0.703 0.688",
+  "view": "0.169 0.138 0.976",
+  "mm": [
+   112.5,
+   -0.6,
+   79.1
+  ],
+  "sapma": 7.1,
+  "durum": "on",
+  "gorunurluk": 0.87,
+  "onden": true
+ },
+ "splenorenal": {
+  "position": "0.1019 0.0636 -0.0223",
+  "normal": "0.180 -0.703 0.688",
+  "view": "-0.263 0.153 0.953",
+  "mm": [
+   101.9,
+   22.3,
+   63.6
+  ],
+  "sapma": 3.1,
+  "durum": "mide",
+  "gorunurluk": 0.86,
+  "onden": true
+ },
+ "phrenicocolic": {
+  "position": "0.1282 0.0320 0.0162",
+  "normal": "0.130 -0.569 0.812",
+  "view": "0.046 0.478 0.877",
+  "mm": [
+   128.2,
+   -16.2,
+   32.0
+  ],
+  "sapma": 4.4,
+  "durum": "on",
+  "gorunurluk": 0.81,
+  "onden": true
+ },
+ "right_subphrenic": {
+  "position": "-0.1006 0.1111 0.0810",
+  "normal": "-0.429 0.352 0.832",
+  "view": "-0.340 0.283 0.897",
+  "mm": [
+   -100.6,
+   -81.0,
+   111.1
+  ],
+  "sapma": 3.5,
+  "durum": "alan",
+  "gorunurluk": 1.0,
+  "onden": true
+ },
+ "left_subphrenic": {
+  "position": "0.1148 0.1110 0.0590",
+  "normal": "0.470 0.595 0.653",
+  "view": "0.342 0.297 0.892",
+  "mm": [
+   114.8,
+   -59.0,
+   111.0
+  ],
+  "sapma": 15.0,
+  "durum": "alan",
+  "gorunurluk": 0.99,
+  "onden": true
+ },
+ "morison": {
+  "position": "-0.0923 0.0228 0.0276",
+  "normal": "-0.242 -0.967 -0.076",
+  "view": "-0.892 -0.441 0.103",
+  "mm": [
+   -92.3,
+   -27.6,
+   22.8
+  ],
+  "sapma": 16.0,
+  "durum": "alan-derin",
+  "gorunurluk": 0.82,
+  "onden": false
+ },
+ "left_subhepatic": {
+  "position": "0.0211 0.0738 0.0760",
+  "normal": "-0.220 -0.824 0.522",
+  "view": "-0.025 0.337 0.941",
+  "mm": [
+   21.1,
+   -76.0,
+   73.8
+  ],
+  "sapma": 4.5,
+  "durum": "alan-derin",
+  "gorunurluk": 0.9,
+  "onden": true
+ },
+ "right_paracolic": {
+  "position": "-0.1311 -0.0593 0.0322",
+  "normal": "-0.648 -0.742 0.175",
+  "view": "-0.513 0.034 0.858",
+  "mm": [
+   -131.1,
+   -32.2,
+   -59.3
+  ],
+  "sapma": 4.3,
+  "durum": "alan",
+  "gorunurluk": 0.88,
+  "onden": false
+ },
+ "left_paracolic": {
+  "position": "0.1272 -0.0480 0.0113",
+  "normal": "0.180 -0.703 0.688",
+  "view": "0.420 0.037 0.907",
+  "mm": [
+   127.2,
+   -11.3,
+   -48.0
+  ],
+  "sapma": 3.9,
+  "durum": "alan",
+  "gorunurluk": 0.82,
+  "onden": true
+ },
+ "right_infracolic": {
+  "position": "-0.0557 -0.0683 0.0278",
+  "normal": "-0.166 -0.746 0.645",
+  "view": "-0.076 -0.057 0.995",
+  "mm": [
+   -55.7,
+   -27.8,
+   -68.3
+  ],
+  "sapma": 9.3,
+  "durum": "alan-derin",
+  "gorunurluk": 0.93,
+  "onden": true
+ },
+ "left_infracolic": {
+  "position": "0.0590 -0.0685 0.0154",
+  "normal": "0.168 -0.757 0.632",
+  "view": "0.069 0.062 0.996",
+  "mm": [
+   59.0,
+   -15.4,
+   -68.5
+  ],
+  "sapma": 3.9,
+  "durum": "alan-derin",
+  "gorunurluk": 0.93,
+  "onden": true
+ },
+ "rectovesical": {
+  "position": "0.0050 -0.1645 0.0077",
+  "normal": "-0.109 -0.426 0.898",
+  "view": "-0.031 0.819 0.573",
+  "mm": [
+   5.0,
+   -7.7,
+   -164.5
+  ],
+  "sapma": 13.3,
+  "durum": "alan-derin",
+  "gorunurluk": 0.69,
+  "onden": false
+ },
+ "greater_sac_line": {
+  "position": "0.0080 -0.0950 0.0221",
+  "normal": "0.997 -0.081 -0.015",
+  "view": "1.000 0.000 -0.000",
+  "mm": [
+   8.0,
+   -22.1,
+   -95.0
+  ],
+  "sapma": 0.0,
+  "durum": "kesit",
+  "gorunurluk": 0.97,
+  "onden": false
+ },
+ "lesser_sac_line": {
+  "position": "0.0080 0.0227 0.0695",
+  "normal": "0.997 -0.081 -0.015",
+  "view": "1.000 0.000 -0.000",
+  "mm": [
+   8.0,
+   -69.5,
+   22.7
+  ],
+  "sapma": 0.0,
+  "durum": "kesit",
+  "gorunurluk": 0.97,
+  "onden": false
+ },
+ "omentum_layers": {
+  "position": "0.0080 -0.0950 0.1201",
+  "normal": "0.997 -0.081 -0.015",
+  "view": "1.000 0.000 -0.000",
+  "mm": [
+   8.0,
+   -120.1,
+   -95.0
+  ],
+  "sapma": 0.1,
+  "durum": "kesit",
+  "gorunurluk": 0.97,
+  "onden": false
+ },
+ "pancreas_cut": {
+  "position": "0.0080 0.0202 0.0564",
+  "normal": "0.997 -0.081 -0.015",
+  "view": "1.000 0.000 0.000",
+  "mm": [
+   8.0,
+   -56.4,
+   20.2
+  ],
+  "sapma": 0.6,
+  "durum": "kesit",
+  "gorunurluk": 0.97,
+  "onden": false
+ }
+}

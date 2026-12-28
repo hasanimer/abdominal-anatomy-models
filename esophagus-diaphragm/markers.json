@@ -1,0 +1,566 @@
+{
+ "cricopharyngeus": {
+  "position": "0.0041 0.3453 0.0055",
+  "normal": "0.347 0.190 -0.918",
+  "view": "0.363 0.124 -0.923",
+  "mm": [
+   4.1,
+   -5.5,
+   345.3
+  ],
+  "sapma": 2.5,
+  "durum": "omurga",
+  "gorunurluk": 0.99,
+  "onden": false
+ },
+ "cervical": {
+  "position": "0.0084 0.3248 0.0019",
+  "normal": "0.252 0.320 -0.913",
+  "view": "0.420 0.097 -0.902",
+  "mm": [
+   8.4,
+   -1.9,
+   324.8
+  ],
+  "sapma": 0.2,
+  "durum": "omurga",
+  "gorunurluk": 1.0,
+  "onden": false
+ },
+ "thoracic": {
+  "position": "-0.0090 0.1809 -0.0055",
+  "normal": "-0.898 -0.430 0.091",
+  "view": "-0.674 0.060 0.736",
+  "mm": [
+   -9.0,
+   5.5,
+   180.9
+  ],
+  "sapma": 0.7,
+  "durum": "kesit",
+  "gorunurluk": 0.95,
+  "onden": false
+ },
+ "abdominal": {
+  "position": "0.0096 0.1110 0.0291",
+  "normal": "-0.254 -0.949 0.185",
+  "view": "-0.551 0.022 0.834",
+  "mm": [
+   9.6,
+   -29.1,
+   111.0
+  ],
+  "sapma": 0.8,
+  "durum": "on+kesit",
+  "gorunurluk": 0.85,
+  "onden": false
+ },
+ "longitudinal_muscle": {
+  "position": "0.0009 0.2189 -0.0088",
+  "normal": "0.176 -0.944 0.279",
+  "view": "0.132 0.109 0.985",
+  "mm": [
+   0.9,
+   8.8,
+   218.9
+  ],
+  "sapma": 2.8,
+  "durum": "kesit",
+  "gorunurluk": 0.68,
+  "onden": false
+ },
+ "circular_muscle": {
+  "position": "0.0033 0.2093 -0.0081",
+  "normal": "0.351 -0.770 0.532",
+  "view": "0.195 0.116 0.974",
+  "mm": [
+   3.3,
+   8.1,
+   209.3
+  ],
+  "sapma": 0.3,
+  "durum": "kesit",
+  "gorunurluk": 0.88,
+  "onden": true
+ },
+ "submucosa": {
+  "position": "0.0039 0.1976 -0.0060",
+  "normal": "-0.162 -0.767 0.621",
+  "view": "0.284 0.126 0.950",
+  "mm": [
+   3.9,
+   6.0,
+   197.6
+  ],
+  "sapma": 0.4,
+  "durum": "kesit",
+  "gorunurluk": 0.9,
+  "onden": true
+ },
+ "mucosa": {
+  "position": "0.0044 0.1860 -0.0028",
+  "normal": "0.160 -0.607 0.778",
+  "view": "0.342 0.139 0.930",
+  "mm": [
+   4.4,
+   2.8,
+   186.0
+  ],
+  "sapma": 0.2,
+  "durum": "kesit",
+  "gorunurluk": 0.94,
+  "onden": true
+ },
+ "lower_sphincter": {
+  "position": "0.0230 0.1195 0.0225",
+  "normal": "0.141 -0.752 0.644",
+  "view": "0.535 0.219 0.816",
+  "mm": [
+   23.0,
+   -22.5,
+   119.5
+  ],
+  "sapma": 0.4,
+  "durum": "on+kesit",
+  "gorunurluk": 0.89,
+  "onden": true
+ },
+ "z_line": {
+  "position": "0.0201 0.1021 0.0254",
+  "normal": "0.178 -0.959 0.222",
+  "view": "0.392 0.123 0.912",
+  "mm": [
+   20.1,
+   -25.4,
+   102.1
+  ],
+  "sapma": 0.5,
+  "durum": "on+kesit",
+  "gorunurluk": 0.82,
+  "onden": false
+ },
+ "trachea": {
+  "position": "-0.0023 0.2979 0.0273",
+  "normal": "-0.097 -0.228 0.969",
+  "view": "-0.009 -0.022 1.000",
+  "mm": [
+   -2.3,
+   -27.3,
+   297.9
+  ],
+  "sapma": 0.6,
+  "durum": "",
+  "gorunurluk": 0.89,
+  "onden": true
+ },
+ "left_bronchus": {
+  "position": "0.0159 0.2188 0.0089",
+  "normal": "0.077 -0.117 0.990",
+  "view": "0.170 0.090 0.981",
+  "mm": [
+   15.9,
+   -8.9,
+   218.8
+  ],
+  "sapma": 0.4,
+  "durum": "",
+  "gorunurluk": 0.89,
+  "onden": true
+ },
+ "aortic_arch": {
+  "position": "0.0139 0.2766 0.0371",
+  "normal": "0.564 0.392 0.727",
+  "view": "0.246 0.511 0.824",
+  "mm": [
+   13.9,
+   -37.1,
+   276.6
+  ],
+  "sapma": 2.7,
+  "durum": "",
+  "gorunurluk": 0.88,
+  "onden": true
+ },
+ "azygos": {
+  "position": "-0.0146 0.2007 -0.0247",
+  "normal": "-0.807 -0.485 -0.337",
+  "view": "-0.938 0.073 -0.340",
+  "mm": [
+   -14.6,
+   24.7,
+   200.7
+  ],
+  "sapma": 1.2,
+  "durum": "",
+  "gorunurluk": 0.95,
+  "onden": false
+ },
+ "thoracic_duct": {
+  "position": "-0.0019 0.1862 -0.0205",
+  "normal": "0.098 -0.488 -0.867",
+  "view": "0.056 0.073 -0.996",
+  "mm": [
+   -1.9,
+   20.5,
+   186.2
+  ],
+  "sapma": 0.8,
+  "durum": "omurga",
+  "gorunurluk": 0.91,
+  "onden": false
+ },
+ "left_recurrent": {
+  "position": "0.0309 0.2422 -0.0012",
+  "normal": "0.195 -0.904 0.381",
+  "view": "0.371 -0.082 0.925",
+  "mm": [
+   30.9,
+   1.2,
+   242.2
+  ],
+  "sapma": 0.4,
+  "durum": "",
+  "gorunurluk": 0.9,
+  "onden": true
+ },
+ "anterior_vagus": {
+  "position": "0.0104 0.1204 0.0295",
+  "normal": "-0.103 -0.532 0.840",
+  "view": "-0.611 -0.003 0.792",
+  "mm": [
+   10.4,
+   -29.5,
+   120.4
+  ],
+  "sapma": 1.2,
+  "durum": "on+kesit",
+  "gorunurluk": 0.9,
+  "onden": true
+ },
+ "posterior_vagus": {
+  "position": "0.0035 0.1462 0.0013",
+  "normal": "-0.261 -0.934 -0.244",
+  "view": "-0.801 0.121 -0.586",
+  "mm": [
+   3.5,
+   -1.3,
+   146.2
+  ],
+  "sapma": 1.5,
+  "durum": "",
+  "gorunurluk": 0.78,
+  "onden": false
+ },
+ "plexus": {
+  "position": "-0.0090 0.1853 -0.0033",
+  "normal": "-0.898 -0.430 0.091",
+  "view": "-0.858 0.001 -0.514",
+  "mm": [
+   -9.0,
+   3.3,
+   185.3
+  ],
+  "sapma": 0.6,
+  "durum": "",
+  "gorunurluk": 0.97,
+  "onden": false
+ },
+ "central_tendon": {
+  "position": "-0.0712 0.1579 -0.0054",
+  "normal": "-0.014 0.971 -0.238",
+  "view": "-0.280 0.819 0.501",
+  "mm": [
+   -71.2,
+   5.4,
+   157.9
+  ],
+  "sapma": 1.2,
+  "durum": "on",
+  "gorunurluk": 0.84,
+  "onden": true
+ },
+ "costal_part": {
+  "position": "0.1649 0.0724 -0.0117",
+  "normal": "0.966 0.243 -0.086",
+  "view": "0.982 0.111 0.154",
+  "mm": [
+   164.9,
+   11.7,
+   72.4
+  ],
+  "sapma": 0.6,
+  "durum": "",
+  "gorunurluk": 1.0,
+  "onden": false
+ },
+ "sternal_part": {
+  "position": "0.0032 0.1209 0.0959",
+  "normal": "0.001 0.317 0.948",
+  "view": "0.001 0.317 0.948",
+  "mm": [
+   3.2,
+   -95.9,
+   120.9
+  ],
+  "sapma": 2.8,
+  "durum": "kenar",
+  "gorunurluk": 1.0,
+  "onden": true,
+  "birlikte_gizlenir": "on"
+ },
+ "sternocostal_triangle": {
+  "position": "0.0153 0.1184 0.0952",
+  "normal": "0.064 -0.334 0.940",
+  "view": "0.244 0.309 0.919",
+  "mm": [
+   15.3,
+   -95.2,
+   118.4
+  ],
+  "sapma": 4.5,
+  "durum": "kenar",
+  "gorunurluk": 0.92,
+  "onden": true,
+  "birlikte_gizlenir": "on"
+ },
+ "lumbocostal_triangle": {
+  "position": "0.0828 0.0303 -0.0761",
+  "normal": "-0.167 -0.945 0.280",
+  "view": "-0.038 -0.015 0.999",
+  "mm": [
+   82.8,
+   76.1,
+   30.3
+  ],
+  "sapma": 0.4,
+  "durum": "on",
+  "gorunurluk": 0.78,
+  "onden": true
+ },
+ "costal_arch": {
+  "position": "0.0709 0.0753 0.1021",
+  "normal": "0.559 0.252 0.790",
+  "view": "0.449 0.199 0.871",
+  "mm": [
+   70.9,
+   -102.1,
+   75.3
+  ],
+  "sapma": 2.1,
+  "durum": "",
+  "gorunurluk": 0.97,
+  "onden": true,
+  "birlikte_gizlenir": "on"
+ },
+ "xiphoid": {
+  "position": "-0.0006 0.1173 0.1030",
+  "normal": "-0.001 0.074 0.997",
+  "view": "-0.001 0.074 0.997",
+  "mm": [
+   -0.6,
+   -103.0,
+   117.3
+  ],
+  "sapma": 3.1,
+  "durum": "",
+  "gorunurluk": 1.0,
+  "onden": true,
+  "birlikte_gizlenir": "on"
+ },
+ "vertebra_t10": {
+  "position": "0.0005 0.1073 -0.0841",
+  "normal": "-0.030 -0.150 -0.988",
+  "view": "0.184 0.074 -0.980",
+  "mm": [
+   0.5,
+   84.1,
+   107.3
+  ],
+  "sapma": 2.3,
+  "durum": "",
+  "gorunurluk": 0.91,
+  "onden": false
+ },
+ "right_crus": {
+  "position": "-0.0090 0.0409 0.0078",
+  "normal": "-0.166 -0.746 0.645",
+  "view": "-0.231 -0.058 0.971",
+  "mm": [
+   -9.0,
+   -7.8,
+   40.9
+  ],
+  "sapma": 1.3,
+  "durum": "on",
+  "gorunurluk": 0.91,
+  "onden": true
+ },
+ "left_crus": {
+  "position": "0.0217 0.0229 -0.0033",
+  "normal": "0.201 -0.765 0.612",
+  "view": "0.407 -0.104 0.908",
+  "mm": [
+   21.7,
+   3.3,
+   22.9
+  ],
+  "sapma": 5.5,
+  "durum": "on",
+  "gorunurluk": 0.95,
+  "onden": true
+ },
+ "median_arcuate": {
+  "position": "0.0081 0.0623 0.0261",
+  "normal": "-0.103 -0.532 0.840",
+  "view": "0.008 -0.056 0.998",
+  "mm": [
+   8.1,
+   -26.1,
+   62.3
+  ],
+  "sapma": 0.4,
+  "durum": "on",
+  "gorunurluk": 0.93,
+  "onden": true
+ },
+ "medial_arcuate": {
+  "position": "-0.0299 0.0496 -0.0261",
+  "normal": "-0.221 -0.897 0.382",
+  "view": "-0.244 -0.101 0.964",
+  "mm": [
+   -29.9,
+   26.1,
+   49.6
+  ],
+  "sapma": 4.3,
+  "durum": "on",
+  "gorunurluk": 0.88,
+  "onden": true
+ },
+ "lateral_arcuate": {
+  "position": "0.0640 0.0401 -0.0554",
+  "normal": "-0.100 -0.966 0.237",
+  "view": "0.017 -0.262 0.965",
+  "mm": [
+   64.0,
+   55.4,
+   40.1
+  ],
+  "sapma": 0.2,
+  "durum": "on",
+  "gorunurluk": 0.78,
+  "onden": false
+ },
+ "esophageal_hiatus": {
+  "position": "0.0008 0.1178 0.0143",
+  "normal": "-0.221 -0.897 0.382",
+  "view": "-0.426 -0.204 0.881",
+  "mm": [
+   0.8,
+   -14.3,
+   117.8
+  ],
+  "sapma": 4.1,
+  "durum": "on",
+  "gorunurluk": 0.89,
+  "onden": true
+ },
+ "caval_opening": {
+  "position": "-0.0300 0.1457 0.0196",
+  "normal": "-0.056 -0.242 0.969",
+  "view": "-0.322 0.819 0.474",
+  "mm": [
+   -30.0,
+   -19.6,
+   145.7
+  ],
+  "sapma": 3.4,
+  "durum": "on",
+  "gorunurluk": 0.69,
+  "onden": true
+ },
+ "aortic_hiatus": {
+  "position": "-0.0018 0.0491 0.0180",
+  "normal": "-0.005 -0.968 0.252",
+  "view": "-0.149 -0.332 0.931",
+  "mm": [
+   -1.8,
+   -18.0,
+   49.1
+  ],
+  "sapma": 2.3,
+  "durum": "on",
+  "gorunurluk": 0.88,
+  "onden": false
+ },
+ "phrenoesophageal": {
+  "position": "0.0029 0.1344 0.0101",
+  "normal": "-0.437 -0.877 -0.198",
+  "view": "-0.851 0.273 -0.448",
+  "mm": [
+   2.9,
+   -10.1,
+   134.4
+  ],
+  "sapma": 5.6,
+  "durum": "",
+  "gorunurluk": 0.75,
+  "onden": false
+ },
+ "inferior_phrenic_artery": {
+  "position": "0.0216 0.0642 0.0225",
+  "normal": "-0.167 -0.945 0.280",
+  "view": "0.429 -0.039 0.903",
+  "mm": [
+   21.6,
+   -22.5,
+   64.2
+  ],
+  "sapma": 3.1,
+  "durum": "on",
+  "gorunurluk": 0.87,
+  "onden": true
+ },
+ "inferior_phrenic_vein": {
+  "position": "-0.0616 0.1563 0.0137",
+  "normal": "-0.005 -0.968 0.252",
+  "view": "-0.139 -0.612 0.778",
+  "mm": [
+   -61.6,
+   -13.7,
+   156.3
+  ],
+  "sapma": 4.0,
+  "durum": "on",
+  "gorunurluk": 0.88,
+  "onden": false
+ },
+ "right_phrenic_nerve": {
+  "position": "-0.0486 0.2050 0.0438",
+  "normal": "-0.100 -0.966 0.237",
+  "view": "-0.507 0.082 0.858",
+  "mm": [
+   -48.6,
+   -43.8,
+   205.0
+  ],
+  "sapma": 0.4,
+  "durum": "",
+  "gorunurluk": 0.7,
+  "onden": false
+ },
+ "left_phrenic_nerve": {
+  "position": "0.0921 0.1988 0.0830",
+  "normal": "0.950 0.309 -0.055",
+  "view": "0.218 0.075 0.973",
+  "mm": [
+   92.1,
+   -83.0,
+   198.8
+  ],
+  "sapma": 0.2,
+  "durum": "",
+  "gorunurluk": 0.94,
+  "onden": true
+ }
+}
